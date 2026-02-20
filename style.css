@@ -1,0 +1,63 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, html {
+    height: 100%;
+    background: #000; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container {
+    width: 200%;
+    height: 100vh;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    filter: brightness(1.3) contrast(1.1);
+    transition: 0.5s;
+}
+
+.button{
+    position: absolute;
+    bottom: 10px;
+    right: 50px;
+    transform: translateY(-50%);
+}
+
+
+#btn{
+    padding:12px 30px;
+    font-size:25px;
+    font-weight: bold;
+    border:none;
+    border-radius:8px;
+    background:#4f46e5;
+    color:black;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Hover effect */
+#btn:hover{
+    background:white;
+    color: black;
+    transform:translateY(-2px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Click effect */
+#btn:active{
+    transform:translateY(0);
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
